@@ -73,6 +73,71 @@
     ]
   },
   {
+    "id": "gulangyu-dusk",
+    "date": "2026-12",
+    "tags": [
+      "motion",
+      "generative",
+      "3d"
+    ],
+    "title": {
+      "zh": "鼓浪屿暮色",
+      "en": "Gulangyu at Dusk"
+    },
+    "subtitle": "复刻浙大猫学长 Vibe Motion 风格",
+    "summary": {
+      "zh": "12 秒代码驱动动效短视频：从艇上驾驶舱望向日落的鼓浪屿海域，叠加航速、方位与气温读数。这是对浙大猫学长 Vibe Motion 风格的复刻。",
+      "en": "A 12-second code-driven motion piece: a cockpit view of Gulangyu at sunset, overlaid with speed, heading, and temperature. A replica in the Vibe Motion style of 浙大猫学长."
+    },
+    "description": {
+      "zh": [
+        "这是一条 12 秒、1920×1080 的代码驱动动效短视频，用来复刻浙大猫学长那一类 Vibe Motion 风格的画面。",
+        "视点在艇上驾驶舱里，望向日落时的鼓浪屿海域。左侧是带圆顶的岸上建筑和棕榈剪影，水面有落日反光；右侧先经过一艘双桅式游轮，远处是帆船、浮标，以及岸上两座细高的塔楼。舱内读数写着气温 24°、地点「Gulangyu · Xiamen / 鼓浪屿 · 厦门海域」，航速从约 12.5 节升到 22.6 节，并标出驶向钢琴码头的方位和海里数。",
+        "成片带声音，可在本页直接播放。文件在 media/gulangyu-dusk/。"
+      ],
+      "en": [
+        "A 12-second, 1920×1080 code-driven motion piece, made as a replica of the Vibe Motion style associated with 浙大猫学长.",
+        "The viewpoint is inside a boat cockpit, looking out at Gulangyu at sunset. On the left are a domed shoreline building and palm silhouettes, with the sun on the water; a twin-masted ferry passes on the right, and a sailboat, a buoy, and two slender towers sit farther off. The overlay reads 24°, “Gulangyu · Xiamen / 鼓浪屿 · 厦门海域,” a speed rising from about 12.5 to 22.6 knots, and a heading toward Piano Wharf.",
+        "The film has a soundtrack and can be played on this page. The files are in media/gulangyu-dusk/."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/gulangyu-dusk/preview.mp4",
+        "poster": "media/gulangyu-dusk/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "zh": "12 秒成片，1920×1080，带声音。驾驶舱望向日落的鼓浪屿海域。",
+          "en": "The 12-second film, 1920×1080, with sound. A cockpit view of Gulangyu at sunset."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/gulangyu-dusk/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": {
+          "zh": "驾驶舱望向落日下的鼓浪屿海域：左侧是带圆顶的岸上建筑和水面反光，远处有帆船、浮标和两座细高塔楼。舱内读数写着 22.4 节、Gulangyu · Xiamen，以及驶向钢琴码头的方位。",
+          "en": "A cockpit view of Gulangyu at sunset: a domed building on the left shore, sun on the water, a sailboat, a buoy, and two slender towers in the distance. The overlay reads 22.4 knots, Gulangyu · Xiamen, and a heading toward Piano Wharf."
+        },
+        "caption": {
+          "zh": "成片截帧",
+          "en": "Still from the film"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "12 秒成片",
+        "labelEn": "12-second film",
+        "href": "media/gulangyu-dusk/preview.mp4",
+        "note": "1920×1080 · 13.3 MB"
+      }
+    ]
+  },
+  {
     "id": "neo-brutalist-showreel",
     "date": "2026-11",
     "tags": [
