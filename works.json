@@ -73,6 +73,71 @@
     ]
   },
   {
+    "id": "spark-handheld",
+    "date": "2026-12",
+    "tags": [
+      "motion",
+      "generative",
+      "3d"
+    ],
+    "title": {
+      "zh": "Spark 掌机",
+      "en": "Spark Handheld"
+    },
+    "subtitle": "透明掌机与绿色卡带",
+    "summary": {
+      "zh": "约 10 秒的复古掌机动效短片：透明掌机旋转亮相，绿色 Spark 卡带飞入并插入，屏幕亮起，镜头推近到 Spark 标志。成片带声音。",
+      "en": "A roughly 10-second retro handheld motion piece: a transparent console spins into view, a green Spark cartridge flies in and seats, the screen lights up, and the camera pushes into the Spark logo. The film has sound."
+    },
+    "description": {
+      "zh": [
+        "这是一条约 10 秒、1920×1080 的动效短片。画面是糖果色的三维动画，背景是浅灰影棚。",
+        "开场是一块像素化的转场，一台透明外壳的复古掌机从画面中央旋转放大，周围弹出粉色花朵、黄色四叶、蓝色刺球和橙色螺母。机身贴着漫画贴纸和 SPARK 闪电标志，未通电的屏幕上有彩色的 Spark 字样。随后一枚亮绿色卡带从左侧飞入，特写标签上是漫画风的 Spark 标志和捕蝇草，再从上方滑入卡槽、卡到位。掌机转回正面，屏幕亮起卡带上的画面，镜头持续推近，直到 Spark 标志铺满画面，最后再被像素转场收进黑场。",
+        "成片带声音，可在本页直接播放。文件在 media/spark-handheld/。"
+      ],
+      "en": [
+        "A roughly 10-second, 1920×1080 motion piece in glossy, candy-colored 3D, set against a soft gray backdrop.",
+        "A blocky pixelated wipe opens the film. A transparent retro handheld spins and scales up from the center, while a pink flower, a yellow quatrefoil, a blue spike ball, and an orange nut pop into the air around it. Stickers cover the body, including a SPARK lightning mark; the unpowered screen shows a pastel Spark wordmark. A bright green cartridge then flies in from the left. A close-up shows its comic Spark logo and Venus flytraps before it slides down into the slot and clicks into place. The console turns to face us, the screen lights up with the cartridge artwork, and the camera pushes in until the Spark logo fills the frame. A pixelated wipe closes the picture to black.",
+        "The film has a soundtrack and can be played on this page. The files are in media/spark-handheld/."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/spark-handheld/preview.mp4",
+        "poster": "media/spark-handheld/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "zh": "约 10 秒成片，1920×1080，带声音。透明掌机与周围的彩色物件。",
+          "en": "The roughly 10-second film, 1920×1080, with sound. A transparent handheld and the colorful objects around it."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/spark-handheld/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": {
+          "zh": "浅灰背景前，一台透明外壳的复古掌机微微倾斜：屏幕上有彩色的 Spark 字样，机身贴着漫画贴纸和 SPARK 闪电标志，周围悬浮着粉色花朵、黄色四叶、蓝色刺球和橙色螺母。",
+          "en": "Against a soft gray background, a transparent retro handheld sits at a slight angle. The screen shows a pastel Spark wordmark, stickers and a SPARK lightning mark cover the body, and a pink flower, yellow quatrefoil, blue spike ball, and orange nut hover around it."
+        },
+        "caption": {
+          "zh": "成片截帧",
+          "en": "Still from the film"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "约 10 秒成片",
+        "labelEn": "10-second film",
+        "href": "media/spark-handheld/preview.mp4",
+        "note": "1920×1080 · 4.0 MB"
+      }
+    ]
+  },
+  {
     "id": "gulangyu-dusk",
     "date": "2026-12",
     "tags": [
