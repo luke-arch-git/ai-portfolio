@@ -10,6 +10,8 @@ GitHub Pages 从 `main` 分支的根目录发布。没有构建步骤。
 
 ## 现在有什么
 
+32 秒个人介绍在[关于页](about.html#intro)，不列入作品表。预览和封面在 `media/about/`。如何新增一件作品，见下面的[添加步骤](#add-a-work)。
+
 | 作品 | 时间 | 在本站 |
 | --- | --- | --- |
 | [STARLING-01 · 星际信使](projects/starling-01/preview/) | 2026-11 | 首页第一张卡片。实时预览在 `projects/starling-01/preview/`，主视觉、GLB、Blender 工程和 10 秒旋转视频都在 `projects/starling-01/output/`。不要移动或覆盖这个目录。 |
@@ -184,6 +186,7 @@ python3 -c "import json; json.load(open('works.json'))"
 路径相对于仓库根目录：
 
 ```text
+media/about/preview.mp4
 media/math-garden/cover.jpg
 projects/starling-01/output/STARLING-01_Hero_2048.png
 ```

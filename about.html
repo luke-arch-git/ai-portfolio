@@ -50,23 +50,32 @@
   </header>
   <main id="main" tabindex="-1">
     <div class="wrap">
-      <article class="prose">
+      <article class="prose about-page">
         <p class="kicker">ABOUT</p>
         <h1 data-i18n="aboutTitle">关于</h1>
-        <p data-i18n="aboutP1">何年（He Nian）。GitHub 账号是 luke-arch-git。</p>
-        <p data-i18n="aboutP2">路径从地理信息系统走到人工智能应用。想做的事很具体：用程序和图像，把复杂的知识变成可以看见、可以跟着学的形状。</p>
-        <ul class="interest-list" data-i18n-aria="interestsLabel" aria-label="关心">
-          <li data-i18n="int1">人工智能</li>
-          <li data-i18n="int2">编程</li>
-          <li data-i18n="int3">AI 教育</li>
-          <li data-i18n="int4">数学可视化</li>
-          <li data-i18n="int5">让复杂的知识变得可学</li>
-        </ul>
-        <p data-i18n="aboutP3">这个网站是这些作品的长期住处。新的 AI 相关作品也收在这里。</p>
-        <p data-i18n="aboutP4">添加一件作品，改仓库根目录的 works.json。画面可以放进 media/，也可以像 STARLING-01 一样放在 projects/ 里再链过来。</p>
-        <div class="about-links">
-          <a class="btn" href="https://github.com/luke-arch-git" target="_blank" rel="me noopener noreferrer">GitHub</a>
-          <a class="btn btn-quiet" href="https://github.com/luke-arch-git/ai-portfolio#add-a-work" target="_blank" rel="noopener noreferrer" data-i18n="readmeLink">添加步骤</a>
+        <div class="about-layout" id="intro">
+          <figure class="player intro-player">
+            <video controls playsinline webkit-playsinline preload="metadata" width="1080" height="1440" poster="media/about/poster.jpg" data-i18n-aria="introVideoLabel" aria-label="个人介绍视频">
+              <source src="media/about/preview.mp4" type="video/mp4">
+            </video>
+            <figcaption data-i18n="introCaption">32 秒个人介绍，1080×1440，带声音。</figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="about-tagline" data-i18n="introTagline">换个角度，世界就不一样了</p>
+            <p data-i18n="aboutP1">何年（He Nian）。GitHub 账号是 luke-arch-git。</p>
+            <p data-i18n="aboutP2">路径从地理信息系统走到人工智能应用。想做的事很具体：用程序和图像，把复杂的知识变成可以看见、可以跟着学的形状。</p>
+            <ul class="interest-list" data-i18n-aria="interestsLabel" aria-label="关心">
+              <li data-i18n="int1">人工智能</li>
+              <li data-i18n="int2">编程</li>
+              <li data-i18n="int3">AI 教育</li>
+              <li data-i18n="int4">数学可视化</li>
+              <li data-i18n="int5">让复杂的知识变得可学</li>
+            </ul>
+            <p data-i18n="aboutP3">这个网站是这些作品的长期住处。新的 AI 相关作品也收在这里。</p>
+            <div class="about-links">
+              <a class="btn" href="https://github.com/luke-arch-git" target="_blank" rel="me noopener noreferrer">GitHub</a>
+            </div>
+          </div>
         </div>
       </article>
     </div>
