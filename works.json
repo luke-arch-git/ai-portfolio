@@ -73,6 +73,71 @@
     ]
   },
   {
+    "id": "spark-keyboard",
+    "date": "2026-12",
+    "tags": [
+      "motion",
+      "generative",
+      "3d"
+    ],
+    "title": {
+      "zh": "Spark 机械键盘",
+      "en": "Spark Mechanical Keyboard"
+    },
+    "subtitle": "组装开箱动效",
+    "summary": {
+      "zh": "约 34 秒的竖屏动效短片：黑金机械键盘在深绿影棚里层层组装，USB-C 插入后 RGB 背光点亮。成片带七层声音设计。",
+      "en": "A roughly 34-second portrait motion piece: a black-and-gold mechanical keyboard is assembled layer by layer in a dark green studio, then RGB lighting comes on after a USB-C cable is plugged in. The film has a seven-layer soundtrack."
+    },
+    "description": {
+      "zh": [
+        "这是一条约 34 秒、1080×1350 的竖屏动效短片。画面是三维动画，背景是深绿色影棚。",
+        "开场零件在空中分层展开：金色定位板、轴体、弹簧和键帽悬浮排列。随后壳体层板叠合、螺丝旋入，卫星轴和钢丝落位，轴体成雨落入定位板，黑色键帽呈波浪落下。金色回车键和右上角带竖槽的金色旋钮键先后就位，右上铭牌写着 Spark。一条带金色接头的 USB-C 线插入后，画面短暂变暗，灯带从黑暗中亮起，彩虹色背光从键帽缝隙透出。镜头再环绕这台已组装完成的键盘，收在一张斜俯的英雄定格上。",
+        "成片带七层声音设计：背景音乐、环境底噪，以及动作、转场、渐强、冲击和细节音效。音乐是 Pixabay 上 alex-morgan 的《Cinematic Corporate》，曲子的 drop 对准 22.1 秒的通电点亮；音效来自 Pixabay、Freesound 和 Kenney 的免版税录音。可在本页直接播放。文件在 media/spark-keyboard/，音频来源见同目录 CREDITS.md。"
+      ],
+      "en": [
+        "A roughly 34-second, 1080×1350 portrait motion piece in 3D, set against a dark green studio backdrop.",
+        "The film opens with the parts floating in layers: a gold plate, switches, springs, and keycaps hanging in the air. The case plates stack, screws go in, a stabilizer and its wire seat, then the switches rain into the plate and the black keycaps fall in a wave. A gold Enter key and a gold knob key with a vertical slot at the top right come down next; the plate is marked Spark. A USB-C cable with a gold connector is plugged in, the picture goes dark for a moment, and a rainbow backlight comes up through the gaps around the keys. The camera then orbits the finished keyboard and holds on a three-quarter hero still.",
+        "The soundtrack is built in seven layers: background music, room tone, and action, transition, riser, impact, and detail effects. The music is Cinematic Corporate by alex-morgan on Pixabay, with the drop aligned to the power-on at 22.1 seconds. The effects are royalty-free recordings from Pixabay, Freesound, and Kenney. The film can be played on this page. The files are in media/spark-keyboard/; audio credits are in CREDITS.md in the same folder."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/spark-keyboard/preview.mp4",
+        "poster": "media/spark-keyboard/poster.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "zh": "约 34 秒成片，1080×1350，带声音。黑金机械键盘的组装与 RGB 通电。",
+          "en": "The roughly 34-second film, 1080×1350, with sound. A black-and-gold mechanical keyboard being assembled and powered on with RGB lighting."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/spark-keyboard/poster.jpg",
+        "width": 1080,
+        "height": 1350,
+        "alt": {
+          "zh": "深绿背景前，一台已组装完成的黑金机械键盘斜放：黑色键帽、金色回车键和右上金色旋钮键，右上铭牌写着 Spark，彩虹色 RGB 背光从键帽缝隙透出，左上角有一根带金色接头的线。",
+          "en": "Against a dark green background, a finished black-and-gold mechanical keyboard sits at an angle. It has black keycaps, a gold Enter key, a gold knob key at the top right, a Spark wordmark on the plate, rainbow RGB light coming through the gaps around the keys, and a cable with a gold connector at the top left."
+        },
+        "caption": {
+          "zh": "成片截帧",
+          "en": "Still from the film"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "34 秒成片",
+        "labelEn": "34-second film",
+        "href": "media/spark-keyboard/preview.mp4",
+        "note": "1080×1350 · 11.9 MB"
+      }
+    ]
+  },
+  {
     "id": "spark-handheld",
     "date": "2026-12",
     "tags": [

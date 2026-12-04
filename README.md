@@ -13,6 +13,7 @@ GitHub Pages 从 `main` 分支的根目录发布。没有构建步骤。
 | 作品 | 时间 | 在本站 |
 | --- | --- | --- |
 | [STARLING-01 · 星际信使](projects/starling-01/preview/) | 2026-11 | 首页第一张卡片。实时预览在 `projects/starling-01/preview/`，主视觉、GLB、Blender 工程和 10 秒旋转视频都在 `projects/starling-01/output/`。不要移动或覆盖这个目录。 |
+| Spark 机械键盘 | 2026-12 | 34 秒竖屏动效成片，带声音。预览和封面在 `media/spark-keyboard/`，详情页可直接播放。音频来源见同目录 `CREDITS.md`。 |
 | Spark 掌机 | 2026-12 | 约 10 秒动效成片，带声音。预览和封面在 `media/spark-handheld/`，详情页可直接播放。 |
 | 鼓浪屿暮色 | 2026-12 | 12 秒代码驱动动效成片，带声音。预览和封面在 `media/gulangyu-dusk/`，详情页可直接播放。 |
 | 新粗野主义动态样片 | 2026-11 | 六张静帧，加 12 秒无声预览。完整母版另存，不进这个仓库。 |
