@@ -15,6 +15,7 @@ GitHub Pages 从 `main` 分支的根目录发布。没有构建步骤。
 | 作品 | 时间 | 在本站 |
 | --- | --- | --- |
 | [STARLING-01 · 星际信使](projects/starling-01/preview/) | 2026-11 | 首页第一张卡片。实时预览在 `projects/starling-01/preview/`，主视觉、GLB、Blender 工程和 10 秒旋转视频都在 `projects/starling-01/output/`。不要移动或覆盖这个目录。 |
+| [当答案不再稀缺](work.html?id=when-answers-are-cheap) | 2026-12 | 约 72 秒竖屏动效成片（1080×1920，30 帧），中文字幕已烧在画面里，旁白用何年本人在 ElevenLabs 克隆的声音，带背景音乐和音效。成片、封面和字幕 `subtitles.srt` 在 `media/when-answers-are-cheap/`，详情页可直接播放。声音素材和插帧工具的来源见同目录 `CREDITS.md`。 |
 | Spark 机械键盘 | 2026-12 | 34 秒竖屏动效成片，带声音。预览和封面在 `media/spark-keyboard/`，详情页可直接播放。音频来源见同目录 `CREDITS.md`。 |
 | Spark 掌机 | 2026-12 | 约 10 秒动效成片，带声音。预览和封面在 `media/spark-handheld/`，详情页可直接播放。 |
 | 鼓浪屿暮色 | 2026-12 | 12 秒代码驱动动效成片，带声音。预览和封面在 `media/gulangyu-dusk/`，详情页可直接播放。 |

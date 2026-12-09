@@ -73,6 +73,83 @@
     ]
   },
   {
+    "id": "when-answers-are-cheap",
+    "date": "2026-12",
+    "tags": [
+      "motion"
+    ],
+    "title": {
+      "zh": "当答案不再稀缺",
+      "en": "When Answers Are No Longer Scarce"
+    },
+    "subtitle": "什么才珍贵？",
+    "summary": {
+      "zh": "约 72 秒的竖屏动效短片，分四段：答案的成本、认知带宽、认知复利、判断力。从「曾经一个答案要翻遍图书馆」讲到「判断力将成为更加稀缺的能力」。旁白用何年本人在 ElevenLabs 克隆的声音。",
+      "en": "A roughly 72-second portrait motion piece in four parts: the cost of answers, cognitive bandwidth, the compounding of understanding, and judgment. It runs from “once, one answer meant searching a whole library” to “judgment will become the scarcer ability.” The narration uses He Nian's own cloned ElevenLabs voice."
+    },
+    "description": {
+      "zh": [
+        "这是一条约 72 秒、1080×1920 的竖屏动效短片，画面在上下黑边之间的横幅里展开，中文字幕烧在画面下方。",
+        "第一段「答案的成本」：棕褐色的档案画面里是一排排图书馆目录柜，然后是深色的搜索界面，搜索框里输入 “why is the sky blue”；接着画面右上角出现价格计数，旁边是一条一路下降、末端散开成彩色光带的曲线，最后落在英文标题 “WHEN ANSWERS ARE CHEAP, WHAT BECOMES PRECIOUS?”。字幕依次是「曾经 一个答案 要翻遍图书馆」「后来 只需一次搜索」「现在 只要一句话」「知识的成本 正在断崖式下降」，再抛出「当答案不再稀缺 什么才珍贵？」。",
+        "第二段「认知带宽」：画面是一页页密集滚动的英文文字，随后是铺满字母的网络图，标着 “~100 TOKENS / S” 和 “~4 WORDS / S”，再接黑白的眼动实验档案影像，停在 “THE BOTTLENECK IS NOT AI. IT IS COGNITIVE BANDWIDTH.”。字幕说 AI 每秒吐出上百个词，眼睛一秒只能读三四个，「稀缺的从来不是答案 而是你有限的认知带宽」。",
+        "第三段「认知复利」：以日出时的地球和 “WHY IS THE SKY BLUE?” 开始，经过地球、月球和月球表面的画面，再到写着 ASK AGAIN、ANSWER、REFLECT 的同心圆环。字幕讲「更好的提问 带来更有价值的答案」，思考与吸收不断拓展认知边界，如此循环往复，「认知开始产生复利」。",
+        "第四段「判断力」：月亮和太阳的插画、月球背面的黑白影像，一座金色天平两端写着 GENERATE 和 CHOOSE，粒子汇聚成 “WHAT BECOMES PRECIOUS?”，最后收在一只蓝色虹膜的眼睛和 “JUDGMENT” 上。字幕讲从海量答案中筛选、辨别美感、判断什么值得相信，「生成的门槛越低 选择的重要性就越高」，结尾是「当智能逐渐走向丰裕 判断力将成为更加稀缺的能力」。",
+        "声音方面，旁白用何年本人在 ElevenLabs 克隆的声音（henian01，模型 eleven_v4），普通话。背景音乐是 Pixabay 上 AtlasAudio 的《Elegant Corporate》；环境声和音效来自 Pixabay、Freesound 和 Kenney 的免费素材，另有少量程序合成，BGM 和音效都按 Sound Skill 的流程选材、合成与混音，成片响度约 −14 LUFS。第二段画面为了放下原速旁白做了拉长，全片再整体加速到 1.15 倍，重定时产生的中间帧用 RIFE 插帧补出。",
+        "可在本页直接播放。文件在 media/when-answers-are-cheap/：成片、封面截帧和字幕文件 subtitles.srt；声音素材和插帧工具的来源见同目录 CREDITS.md。"
+      ],
+      "en": [
+        "A roughly 72-second, 1080×1920 portrait motion piece. The picture sits in a wide band between black bars at the top and bottom, with Chinese subtitles burned in below it.",
+        "Part one, the cost of answers: sepia archive footage of rows of library card-catalog drawers, then a dark search interface where “why is the sky blue” is typed into the search box. A price counter then appears in the top right, next to a curve that falls and fans out into colored light trails, and the part ends on the English title “WHEN ANSWERS ARE CHEAP, WHAT BECOMES PRECIOUS?”. The subtitles read, in turn, “once, one answer meant searching a whole library,” “later, a single search was enough,” “now, one sentence is enough,” and “the cost of knowledge is falling off a cliff,” before asking “when answers are no longer scarce, what is precious?”.",
+        "Part two, cognitive bandwidth: pages of dense, scrolling English text, then a network of scattered letters labeled “~100 TOKENS / S” and “~4 WORDS / S,” followed by black-and-white archive footage of an eye-movement experiment, stopping on “THE BOTTLENECK IS NOT AI. IT IS COGNITIVE BANDWIDTH.”. The subtitles say AI outputs hundreds of words a second while the eye reads only three or four, and that “what is scarce was never the answer, but your limited cognitive bandwidth.”",
+        "Part three, the compounding of understanding: it opens on the Earth at sunrise with “WHY IS THE SKY BLUE?”, moves through views of the Earth, the Moon, and the lunar surface, then to concentric rings labeled ASK AGAIN, ANSWER, and REFLECT. The subtitles say better questions bring more valuable answers, that thinking about and absorbing answers keeps widening the boundaries of understanding, and that through this cycle “understanding starts to compound.”",
+        "Part four, judgment: illustrations of the moon and sun, black-and-white footage of the far side of the Moon, a golden balance scale with GENERATE and CHOOSE on its pans, particles gathering into “WHAT BECOMES PRECIOUS?”, and finally a blue-irised eye with the word “JUDGMENT.”. The subtitles talk about filtering useful information out of a flood of answers, telling what has beauty, and judging what deserves belief: “the lower the barrier to generating, the more important choosing becomes.” The film closes on “as intelligence grows abundant, judgment will become the scarcer ability.”",
+        "For sound, the narration uses He Nian's own cloned ElevenLabs voice (henian01, model eleven_v4), in Mandarin. The music is Elegant Corporate by AtlasAudio on Pixabay. The room tone and effects are free assets from Pixabay, Freesound, and Kenney, plus a few procedurally synthesized sounds; the music and effects were sourced, synthesized, and mixed following the Sound Skill workflow, and the finished film measures about −14 LUFS. The second part was lengthened so the narration could play at its natural pace, and the whole film was then sped up to 1.15×; the in-between frames from retiming were generated with RIFE frame interpolation.",
+        "The film can be played on this page. The files are in media/when-answers-are-cheap/: the film, a poster still, and the subtitle file subtitles.srt. Credits for the audio sources and the interpolation tool are in CREDITS.md in the same folder."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/when-answers-are-cheap/preview.mp4",
+        "poster": "media/when-answers-are-cheap/poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "caption": {
+          "zh": "约 72 秒成片，1080×1920，30 帧，带旁白、背景音乐和音效，中文字幕已烧在画面里。",
+          "en": "The roughly 72-second film, 1080×1920, 30 fps, with narration, music, and sound effects. The Chinese subtitles are burned in."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/when-answers-are-cheap/poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": {
+          "zh": "黑色背景上，一只蓝色虹膜、金色瞳孔边缘的眼睛，虹膜外圈绕着细小的刻度和光点；眼睛下方是衬线体的英文 “JUDGMENT”，再往下是中文字幕「判断力将成为更加稀缺的能力」。",
+          "en": "On a black background, an eye with a blue iris and a golden ring around the pupil, circled by tiny tick marks and points of light. Below the eye is the serif English word “JUDGMENT,” and below that the Chinese subtitle “判断力将成为更加稀缺的能力”."
+        },
+        "caption": {
+          "zh": "成片截帧",
+          "en": "Still from the film"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "约 72 秒成片",
+        "labelEn": "72-second film",
+        "href": "media/when-answers-are-cheap/preview.mp4",
+        "note": "1080×1920 · 30 fps · 32.5 MB"
+      },
+      {
+        "label": "字幕 SRT",
+        "labelEn": "Subtitles (SRT)",
+        "href": "media/when-answers-are-cheap/subtitles.srt",
+        "note": "35 cues · 中文"
+      }
+    ]
+  },
+  {
     "id": "spark-keyboard",
     "date": "2026-12",
     "tags": [
