@@ -73,6 +73,75 @@
     ]
   },
   {
+    "id": "caldera",
+    "date": "2026-12",
+    "tags": [
+      "motion",
+      "generative",
+      "3d"
+    ],
+    "title": {
+      "zh": "烬海",
+      "en": "Caldera"
+    },
+    "subtitle": "CALDERA · 熔岩星球探测车",
+    "summary": {
+      "zh": "48 秒的横屏动效短片：一颗黑色岩石、金色岩浆河的熔岩星球，天上是银河和被日食遮住的行星。探测车驶进峡谷，用激光雷达扫描地形。配暗色科幻电子配乐与音效。",
+      "en": "A 48-second landscape motion piece: a lava planet of black rock and golden magma rivers, with the Milky Way and an eclipsed planet overhead. A rover drives into a canyon and scans the terrain with lidar. It has a dark sci-fi electronic score and sound effects."
+    },
+    "description": {
+      "zh": [
+        "这是一条 48 秒、1920×1080 的横屏动效短片，三维画面，30 帧，带声音。",
+        "开场是一个深色对话界面：先出现「我想测一下你的实力」，再出现一道题目——做一颗熔岩星球，黑色的岩石，金色的岩浆河，天上是银河，远看像张照片，点一下就能开车进去。中间有一个带刻度的强度滑块被拖到最右端，随后对话里出现一张星球卡片，上面写着「打开 烬海.html」。",
+        "进入星球后，画面是黑色岩石和一条条金色岩浆河，夜空中有银河，还有一颗被日食遮住大半、边缘透出白光的行星。一台六轮探测车沿着岩浆之间的灰色小路驶进峡谷。画面角落有罗盘方位、速度和里程读数，左上角写着「烬海 CALDERA」。按下「扫描」后，青色的激光雷达网格铺在地面和岩壁上，底部出现 LIDAR 进度。",
+        "结尾探测车驶出峡谷，行星和银河升到天上，画面中央落下标题「烬海 CALDERA」和落款「何年 Spark」。",
+        "声音是暗色科幻电子配乐加音效：键盘敲击、滑块咔嗒、探测车引擎、雷达扫描声和收尾和弦。配乐和大部分音效为程序合成，另有 Pixabay 和 Kenney 的免版税音效素材。可在本页直接播放，音频来源见 media/caldera/ 里的 CREDITS.md。"
+      ],
+      "en": [
+        "A 48-second, 1920×1080 landscape motion piece in 3D, at 30 fps, with sound.",
+        "It opens on a dark chat interface. First a message reads “I want to test your ability”, then a challenge appears: make a lava planet with black rock, golden magma rivers, and the Milky Way overhead, one that looks like a photograph from afar and can be driven into with a click. A tick-marked intensity slider is dragged to its far end, and a planet card labeled “Open 烬海.html” appears in the conversation.",
+        "Inside the planet, the picture shows black rock and golden magma rivers under a night sky with the Milky Way and a planet mostly hidden in eclipse, white light leaking from its rim. A six-wheeled rover follows a gray road between the magma into a canyon. Corners of the frame carry a compass heading, speed, and distance readouts, and the top left reads “烬海 CALDERA”. When Scan is pressed, a cyan lidar grid spreads over the ground and the canyon wall, with a LIDAR progress readout at the bottom.",
+        "At the end the rover drives out of the canyon, the planet and the Milky Way rise into the sky, and the title “烬海 CALDERA” and the signature “何年 Spark” settle in the center.",
+        "The sound is a dark sci-fi electronic score with effects: keyboard taps, slider clicks, the rover engine, radar sweeps, and a closing chord. The score and most effects are synthesized in code, with royalty-free effects from Pixabay and Kenney added. The film plays on this page. Audio credits are in CREDITS.md in media/caldera/."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/caldera/preview.mp4",
+        "poster": "media/caldera/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "zh": "48 秒成片，1920×1080，30 帧，带配乐和音效。熔岩星球上的探测车峡谷驾驶与激光雷达扫描。",
+          "en": "The 48-second film, 1920×1080, 30 fps, with score and sound effects. A rover driving through a lava-planet canyon and scanning it with lidar."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/caldera/poster.jpg",
+        "width": 1920,
+        "height": 1080,
+        "alt": {
+          "zh": "满天繁星和银河下，一颗被日食遮住大半的行星边缘透出白光。画面上方是金色的「烬海」二字，下面是「CALDERA」和手写落款「何年 Spark」。远处暗色岩石之间的小路上有一台六轮探测车，两侧有一线金色岩浆。",
+          "en": "Under a dense field of stars and the Milky Way, a planet mostly hidden in eclipse leaks white light along its rim. The gold characters 烬海 sit at the top, with CALDERA and the handwritten signature 何年 Spark below. A six-wheeled rover sits on a road between dark rocks in the distance, with a thin line of golden magma on both sides."
+        },
+        "caption": {
+          "zh": "成片截帧（结尾标题）",
+          "en": "Still from the film (closing title)"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "48 秒成片",
+        "labelEn": "48-second film",
+        "href": "media/caldera/preview.mp4",
+        "note": "1920×1080 · 30 fps · 47.3 MB"
+      }
+    ]
+  },
+  {
     "id": "when-answers-are-cheap",
     "date": "2026-12",
     "tags": [
