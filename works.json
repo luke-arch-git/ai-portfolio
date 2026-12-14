@@ -73,6 +73,76 @@
     ]
   },
   {
+    "id": "vibe-motion",
+    "date": "2026-12",
+    "tags": [
+      "motion",
+      "generative"
+    ],
+    "title": {
+      "zh": "什么是 Vibe Motion",
+      "en": "What Is Vibe Motion"
+    },
+    "subtitle": "画一片会旋转的星空",
+    "summary": {
+      "zh": "15 秒的竖屏动效短片：从「什么是 Vibe Motion」的标题开始，一句话「画一片会旋转的星空」散成代码，代码再变成一幅旋转星空的油画，结尾落在发光的标志上。带声音。",
+      "en": "A 15-second portrait motion piece: it opens on the title “什么是 Vibe Motion” (What is Vibe Motion?), a sentence “画一片会旋转的星空” (paint a swirling starry sky) scatters into code, the code turns into a painting of a swirling starry sky, and the film ends on a glowing logo. With sound."
+    },
+    "description": {
+      "zh": [
+        "这是一条 15 秒、1080×1920 的竖屏动效短片，30 帧，带声音。",
+        "开场是浅米色背景，先出现一道竖线光标，然后逐字打出「什么是」和「Vibe Motion」。文字左侧画出一道黑色笔触，笔触随后向右拉成一条弧线，文字隐去。",
+        "接着画面变成蓝色：先是粗笔触画成的旋涡，再逐渐变成带黄色星星的旋转星空。深蓝色背景上写出手写体的「画一片会旋转的星空」，这行字随后碎成飞散的字母和碎片。",
+        "碎片散开后，画面上出现一段代码：function starryNight(t)，里面依次是 translate(540, 780)、rotate(-t / 60)、一个画 660 个点的循环，以及 point(x, y)。代码中央亮起一个光点，周围的粒子旋转成旋涡，最后铺满成一幅旋转星空的油画：蓝色旋涡状的夜空、黄色的月亮和星星、左侧深色的柏树，底部是村庄。",
+        "结尾回到深蓝色背景，先是一道竖线光标，然后亮起一个发光的白色标志，形状像字母 M，下面有一张笑脸。",
+        "声音方面，开头能听到人声说「什么是 Vibe Motion?」，之后是音乐和音效。可在本页直接播放。文件在 media/vibe-motion/：成片和封面截帧。"
+      ],
+      "en": [
+        "A 15-second, 1080×1920 portrait motion piece at 30 fps, with sound.",
+        "It opens on a light beige background. A vertical cursor appears, then “什么是” and “Vibe Motion” are typed out letter by letter. A black brush stroke is drawn to the left of the text, then stretches to the right into a curved line as the text fades out.",
+        "The picture then turns blue: first a vortex drawn with thick strokes, which gradually becomes a rotating starry sky with yellow stars. On a deep blue background, the handwritten line “画一片会旋转的星空” (paint a swirling starry sky) is written, and then breaks apart into flying letters and fragments.",
+        "As the fragments scatter, a piece of code appears: function starryNight(t), with translate(540, 780), rotate(-t / 60), a loop that draws 660 points, and point(x, y). A point of light glows in the middle of the code, particles around it spin into a vortex, and finally the frame fills with a painting of a swirling starry sky: a blue, vortex-shaped night sky, a yellow moon and stars, a dark cypress on the left, and a village at the bottom.",
+        "At the end the frame returns to deep blue. A vertical cursor appears, then a glowing white logo lights up, shaped like the letter M with a smile underneath.",
+        "For sound, a voice saying “什么是 Vibe Motion?” can be heard at the start, followed by music and sound effects. The film can be played on this page. The files are in media/vibe-motion/: the film and a poster still."
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "media/vibe-motion/preview.mp4",
+        "poster": "media/vibe-motion/poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "caption": {
+          "zh": "15 秒成片，1080×1920，30 帧，带声音。从标题「什么是 Vibe Motion」到文字、代码，再到旋转星空油画和结尾标志。",
+          "en": "The 15-second film, 1080×1920, 30 fps, with sound. From the title “什么是 Vibe Motion” through text and code to a swirling starry-sky painting and the closing logo."
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/vibe-motion/poster.jpg",
+        "width": 1080,
+        "height": 1920,
+        "alt": {
+          "zh": "浅米色背景中央，黑色粗笔触在左，右边是两行黑色文字：「什么是」和「Vibe Motion」。",
+          "en": "On a light beige background, a thick black brush stroke on the left, with two lines of black text to its right: “什么是” and “Vibe Motion”."
+        },
+        "caption": {
+          "zh": "成片截帧（开场标题）",
+          "en": "Still from the film (opening title)"
+        }
+      }
+    ],
+    "downloads": [
+      {
+        "label": "15 秒成片",
+        "labelEn": "15-second film",
+        "href": "media/vibe-motion/preview.mp4",
+        "note": "1080×1920 · 30 fps · 25.3 MB"
+      }
+    ]
+  },
+  {
     "id": "caldera",
     "date": "2026-12",
     "tags": [

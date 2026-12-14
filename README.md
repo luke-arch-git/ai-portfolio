@@ -15,6 +15,7 @@ GitHub Pages 从 `main` 分支的根目录发布。没有构建步骤。
 | 作品 | 时间 | 在本站 |
 | --- | --- | --- |
 | [STARLING-01 · 星际信使](projects/starling-01/preview/) | 2026-11 | 首页第一张卡片。实时预览在 `projects/starling-01/preview/`，主视觉、GLB、Blender 工程和 10 秒旋转视频都在 `projects/starling-01/output/`。不要移动或覆盖这个目录。 |
+| [什么是 Vibe Motion](work.html?id=vibe-motion) | 2026-12 | 15 秒竖屏动效成片（1080×1920，30 帧），从标题「什么是 Vibe Motion」到「画一片会旋转的星空」、代码，再到旋转星空油画和结尾标志，带声音。成片和封面在 `media/vibe-motion/`，详情页可直接播放。 |
 | [烬海 · CALDERA](work.html?id=caldera) | 2026-12 | 48 秒横屏动效成片（1920×1080，30 帧），熔岩星球、探测车峡谷驾驶与激光雷达扫描，带暗色科幻电子配乐和音效。成片和封面在 `media/caldera/`，详情页可直接播放。音频来源见同目录 `CREDITS.md`。 |
 | [当答案不再稀缺](work.html?id=when-answers-are-cheap) | 2026-12 | 约 72 秒竖屏动效成片（1080×1920，30 帧），中文字幕已烧在画面里，旁白用何年本人在 ElevenLabs 克隆的声音，带背景音乐和音效。成片、封面和字幕 `subtitles.srt` 在 `media/when-answers-are-cheap/`，详情页可直接播放。声音素材和插帧工具的来源见同目录 `CREDITS.md`。 |
 | Spark 机械键盘 | 2026-12 | 34 秒竖屏动效成片，带声音。预览和封面在 `media/spark-keyboard/`，详情页可直接播放。音频来源见同目录 `CREDITS.md`。 |
